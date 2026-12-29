@@ -2,9 +2,18 @@
 
 ## About
 
-This repository contains practical implementations of Sensor Data Analytics (SDA) using Python, Machine Learning, and Google Colab.
+This repository contains the practical implementations of Sensor Data Analytics (SDA) using Python, Machine Learning, and Google Colab.
 
-The practicals focus on sensor data analysis, visualization, regression models, and prediction performance.
+It includes hands-on experiments performed as part of the SDA laboratory curriculum.
+
+## Objectives
+
+- Understand sensor data analytics.
+- Perform data cleaning and preprocessing.
+- Explore data visualization techniques.
+- Implement machine learning algorithms.
+- Evaluate and compare model performance.
+- Understand real-world data analysis applications.
 
 ## Technologies Used
 
@@ -15,72 +24,23 @@ The practicals focus on sensor data analysis, visualization, regression models, 
 - Matplotlib
 - Scikit-learn
 
-## Regression Models and Prediction Performance
+## Repository Structure
 
-### Aim
-
-To implement regression models and analyse their prediction performance using sensor data.
-
-### Problem Statement
-
-Predict the HVAC energy consumption of a smart building using sensor inputs.
-
-### Input Features
-
-- Outside Temperature
-- Humidity
-- Number of Occupants
-- Hour of the Day
-
-### Target Output
-
-- Energy Consumption (kWh)
-
-### Regression Models Implemented
-
-- Simple Linear Regression
-- Multiple Linear Regression
-- Polynomial Regression
-- Decision Tree Regression
-- Random Forest Regression
-
-### Evaluation Metrics
-
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
-- R² Score
-
-### Data Visualization
-
-- Scatter plots
-- Correlation analysis
-- Regression lines
-- Actual vs. predicted values
-- Residual histogram
-- Model performance comparison
+- Jupyter Notebooks
+- Datasets
+- Output Visualizations
+- README.md
 
 ## How to Run
 
-1. Open the notebook in Google Colab.
-2. Import the required libraries.
-3. Execute all cells sequentially.
-4. Analyse the graphs and model performance.
-
-## Learning Outcomes
-
-- Understanding sensor data analysis.
-- Implementing regression algorithms.
-- Evaluating machine learning models.
-- Visualizing data and prediction errors.
-- Predicting energy consumption using sensor inputs.
-
-## Academic Information
-
-- **Course:** B.Tech
-- **Branch:** Artificial Intelligence and Data Science
-- **College:** YCCE, Nagpur
-- **Subject:** Sensor Data Analytics
+1. Download the required notebook.
+2. Open it in Google Colab.
+3. Upload the required dataset, if applicable.
+4. Run the code cells.
+5. View the results and visualizations.
 
 ## Author
 
-Sanskruti Zode
+**Sanskruti Zode**  
+B.Tech – Artificial Intelligence & Data Science  
+YCCE, Nagpur
